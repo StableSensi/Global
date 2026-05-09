@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Operator Profile | iGaming Market Intelligence</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <main class="page product-page">
+    <nav class="home-topbar" aria-label="Site navigation">
+      <a class="brand-mark" href="index.html">RegIntel</a>
+      <a id="countryBackLink" href="index.html">Country profile</a>
+    </nav>
+
+    <header class="profile-hero">
+      <div>
+        <p class="eyebrow">Operator profile</p>
+        <h1 id="operatorTitle">Operator Profile</h1>
+        <p class="subtitle" id="operatorSubtitle"></p>
+      </div>
+      <aside class="region-status" id="operatorStatus"></aside>
+    </header>
+
+    <section class="profile-grid">
+      <article class="profile-card"><span>Legal entity</span><strong id="legalEntity"></strong></article>
+      <article class="profile-card"><span>Country / market</span><strong id="operatorCountry"></strong></article>
+      <article class="profile-card"><span>Licence type</span><strong id="operatorLicence"></strong></article>
+      <article class="profile-card"><span>Confidence</span><strong id="operatorConfidence"></strong></article>
+    </section>
+
+    <section class="detail-grid">
+      <article class="insight-panel">
+        <h2>Brands</h2>
+        <div class="stack spacious" id="operatorBrands"></div>
+      </article>
+      <article class="insight-panel">
+        <h2>Approved Domains</h2>
+        <div class="stack spacious" id="operatorDomains"></div>
+      </article>
+      <article class="insight-panel">
+        <h2>Company Context</h2>
+        <dl class="definition-list" id="companyFields"></dl>
+      </article>
+      <article class="insight-panel">
+        <h2>Source & Notes</h2>
+        <div class="source-list compact-source" id="operatorSource"></div>
+      </article>
+    </section>
+  </main>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/import-masterlist.js"></script>
+  <script src="assets/js/operator.js"></script>
+</body>
+</html>

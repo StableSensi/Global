@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Country Market Profile | iGaming Market Intelligence</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <main class="page product-page">
+    <nav class="home-topbar" aria-label="Site navigation">
+      <a class="brand-mark" href="index.html">RegIntel</a>
+      <a id="regionBackLink" href="index.html">Region workspace</a>
+    </nav>
+
+    <header class="profile-hero">
+      <div>
+        <p class="eyebrow">Country profile</p>
+        <h1 id="countryTitle">Market Profile</h1>
+        <p class="subtitle" id="countrySubtitle"></p>
+      </div>
+      <aside class="region-status" id="countryStatus"></aside>
+    </header>
+
+    <section class="profile-grid">
+      <article class="profile-card">
+        <span>Regulator</span>
+        <strong id="regulatorName"></strong>
+      </article>
+      <article class="profile-card">
+        <span>Licence types</span>
+        <strong id="licenceTypes"></strong>
+      </article>
+      <article class="profile-card">
+        <span>Operators</span>
+        <strong id="countryOperatorCount">0</strong>
+      </article>
+      <article class="profile-card">
+        <span>Brand/domain fields</span>
+        <strong id="countryBrandDomainCount">0</strong>
+      </article>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>Source Pathway</h2>
+          <p>Primary regulator pathway for market validation.</p>
+        </div>
+      </div>
+      <div class="source-list" id="countrySource"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>Operators</h2>
+          <p>Entity records linked to brands, domains and licence models.</p>
+        </div>
+      </div>
+      <div class="operator-card-grid" id="countryOperators"></div>
+    </section>
+  </main>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/import-masterlist.js"></script>
+  <script src="assets/js/country.js"></script>
+</body>
+</html>
